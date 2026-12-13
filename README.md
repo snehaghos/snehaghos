@@ -18,9 +18,6 @@
 ## 🌐 Socials
 
 <p>
-  <a href="https://www.instagram.com/snehaghoshal_art/">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
-  </a>
   <a href="https://www.linkedin.com/in/sneha-ghoshal-aa4459327/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
